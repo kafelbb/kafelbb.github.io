@@ -3,7 +3,7 @@
 
   const urlMap = {
     'more about me': 'more.html',
-    'my hobbies': 'hobbies.html',
+    'my works': 'hobbies.html',
     'my socials': 'socials.html'
   };
 

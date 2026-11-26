@@ -215,6 +215,7 @@ a{
     }
 .fav{
     height: 175%;
+    overflow-y: auto;
 }
 
 /*bg*/

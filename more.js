@@ -1,7 +1,7 @@
 ﻿document.addEventListener('DOMContentLoaded', () => {
   const urlMap = {
     'my socials': 'socials.html',
-    'my hobbies': 'hobbies.html',
+    'my works': 'hobbies.html',
     'back': 'index.html',
     
     'github' : 'https://github.com/kafelbb',

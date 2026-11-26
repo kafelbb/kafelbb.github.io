@@ -2,13 +2,14 @@
   const urlMap = {
 
     'more about me': 'more.html',
-    'my hobbies': 'hobbies.html',
+    'my works': 'hobbies.html',
     'back': 'index.html',
 
     'github' : 'https://github.com/kafelbb',
     'tiktok' :'https://www.tiktok.com/@rosinfluxx',
     'youtube' : 'https://www.youtube.com/@kafelbb',
-    'soundcloud' : 'https://on.soundcloud.com/0MQzL7n0pa5H7TNmtp'
+    'soundcloud' : 'https://on.soundcloud.com/0MQzL7n0pa5H7TNmtp',
+    'music playlist' : 'https://youtube.com/playlist?list=PLR5_tz9kRn6A&si=qgNiQqrf7YFtKH1j'
   };
 
   document.addEventListener('click', (event) => {
